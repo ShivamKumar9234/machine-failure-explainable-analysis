@@ -47,7 +47,7 @@ An end-to-end, explainable machine learning analysis to predict industrial machi
 ## 7. How to Run
 ```bash
 # 1. Clone the repository and navigate to the project folder
-git clone <your-repo-url>
+git clone https://github.com/ShivamKumar9234/machine-failure-explainable-analysis.git
 cd machine-failure-explainable-analysis
 
 # 2. Create and activate a virtual environment (optional but recommended)
